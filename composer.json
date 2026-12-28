@@ -1,23 +1,23 @@
 {
     "name": "worldline/module-magento-payment",
-    "description": "Worldline Online Payments",
+    "description": "Worldline GoPay",
     "require": {
         "php": ">=7.3",
         "ext-json": "*",
-        "worldline/module-magento-payment-credit-card": "1.63.0",
-        "worldline/module-magento-payment-redirect-payment": "1.62.0",
-        "worldline/module-magento-payment-graph-ql": "1.55.0"
+        "worldline/module-magento-payment-credit-card": "1.64.0",
+        "worldline/module-magento-payment-redirect-payment": "1.63.0",
+        "worldline/module-magento-payment-graph-ql": "1.56.0"
     },
     "suggest": {
         "worldline/module-magento-recurring-payments": "Allow recurring payments",
         "worldline/module-magento-theme-hyva": "Hyva Luma checkout support"
     },
     "type": "magento2-module",
-    "version": "2.62.0",
+    "version": "2.63.0",
     "license": ["MIT"],
     "authors": [
         {
-            "name": "Worldline Online Payments",
+            "name": "Worldline GoPay",
             "homepage": "https://worldline.com/"
         }
     ],

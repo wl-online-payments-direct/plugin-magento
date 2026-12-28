@@ -1,1 +1,1 @@
-Built from Worldline-Plugins/plugin-magento-PRE-RELEASE@2.62.0 on Wed Dec  2 15:20:13 UTC 2026
+Built from Worldline-Plugins/plugin-magento-PRE-RELEASE@2.63.0 on Mon Dec 28 11:07:02 UTC 2026
